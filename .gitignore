@@ -1,0 +1,8 @@
+*.exe
+*.dat
+config.ini
+pause.txt
+logs/
+dist/
+_archive*/
+Keygen.*
